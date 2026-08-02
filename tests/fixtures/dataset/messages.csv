@@ -1,0 +1,9 @@
+message_id,user_id,conversation_type,group_id,business_id,sender_user_id,created_at,message_text,media_type,media_id,forwarded_count
+M001,U1,personal,,,U9,2026-08-01T09:00:00,Hey can you pay the electricity bill today? Its urgent,,,0
+M002,U1,group,G1,,U2,2026-08-01T22:30:00,Random meme forward,,,7
+M003,U1,group,G1,,U2,2026-08-01T22:35:00,Hey @U1 quick question can you review the doc before 6pm today?,,,0
+M004,U1,business,,B1,,2026-08-01T14:00:00,50% off flash sale ends tonight!,,,0
+M005,U1,business,,B2,,2026-08-01T14:05:00,URGENT: verify your account with OTP or it will be blocked. Click http://xn--paytrn-bank.co/verify,,,3
+M006,U1,personal,,,U8,2026-08-01T07:15:00,Good morning 🙏,,,0
+M007,U1,business,,B3,,2026-08-01T13:00:00,Your order ORD-192 has been shipped. Delivery expected tomorrow.,,,0
+M008,U1,group,G2,,U4,2026-08-01T21:45:00,Society AGM tomorrow at 6pm in the clubhouse. All members please attend.,,,0

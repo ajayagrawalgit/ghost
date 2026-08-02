@@ -1,0 +1,8 @@
+message_id,user_id,conversation_type,group_id,business_id,sender_user_id,created_at,message_text,media_type,media_id
+H001,U1,personal,,,U9,2026-07-28T09:00:00,Please pay the water bill by evening,,
+H002,U1,group,G1,,U2,2026-07-30T22:30:00,Weekend meme forward chain,,
+H003,U1,business,,B1,,2026-07-27T14:00:00,Monsoon sale flat 40% off,,
+H004,U1,business,,B2,,2026-07-25T14:05:00,Verify your PayTrn account or lose access,,
+H005,U1,business,,B3,,2026-07-30T10:00:00,Your order ORD-100 was delivered,,
+H006,U1,group,G2,,U4,2026-07-26T21:45:00,Society meeting held on Saturday,,
+H007,U1,personal,,,U8,2026-07-31T07:10:00,Good morning have a great day,,

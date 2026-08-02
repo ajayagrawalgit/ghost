@@ -1,0 +1,40 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - HOST=0.0.0.0
+      - PORT=8000
+      - ENVIRONMENT=development
+    volumes:
+      - ./backend:/app/backend
+      - ./runtime:/app/runtime
+      - ./media:/app/media
+      - ./resolver:/app/resolver
+      - ./context:/app/context
+      - ./policy:/app/policy
+      - ./compiler:/app/compiler
+      - ./decision:/app/decision
+      - ./analytics:/app/analytics
+      - ./bundles:/app/bundles
+      - ./replay:/app/replay
+      - ./timeline:/app/timeline
+      - ./safety:/app/safety
+      - ./personalization:/app/personalization
+      - ./evidence:/app/evidence
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - NEXT_PUBLIC_API_URL=http://localhost:8000
+    depends_on:
+      - backend

@@ -1,0 +1,9 @@
+message_id,user_id,event_type,event_time
+H001,U1,replied,2026-07-28T09:05:00
+H002,U1,dismissed,2026-07-30T22:31:00
+H003,U1,opened,2026-07-27T14:02:00
+H004,U1,reported,2026-07-25T14:10:00
+H004,U1,muted,2026-07-25T14:11:00
+H005,U1,opened,2026-07-30T10:02:00
+H006,U1,dismissed,2026-07-26T21:46:00
+H007,U1,dismissed,2026-07-31T07:11:00

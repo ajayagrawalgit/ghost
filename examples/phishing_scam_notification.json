@@ -1,0 +1,11 @@
+{
+  "raw_text": "URGENT: Your account balance is $0! Click http://verify-bank-fraud.ru/login immediately!",
+  "media_type": "text",
+  "metadata": {
+    "source_app": "SMS",
+    "sender_id": "unknown_sender_99",
+    "sender_name": "+1-800-FAKE-BANK",
+    "raw_channel": "sms"
+  },
+  "user_id": "usr_parent_alice"
+}

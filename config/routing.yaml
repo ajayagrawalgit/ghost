@@ -1,0 +1,13 @@
+weights:
+  urgency: 0.25
+  relevance: 0.20
+  trust: 0.15
+  risk: 0.20
+  time_sensitivity: 0.10
+  actionability: 0.10
+thresholds:
+  notify: 0.70
+  digest: 0.35
+penalties:
+  scam_probability: 0.30
+  risk_mute: 0.70

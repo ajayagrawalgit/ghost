@@ -1,0 +1,3 @@
+group_id,group_name,group_type,size,admin_user_ids,is_broadcast,recent_activity,created_at
+G1,Office Chat,office,25,U2;U3,false,80,2024-01-15T10:00:00
+G2,Society Notices,society,180,U4,true,15,2023-03-10T09:00:00

@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-08-01T15:15:11.715941+00:00",
+  "checks": {
+    "backend": {
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    "frontend": {
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    "health": {
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    "swagger": {
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    "routing": {
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    "media": {
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    "evidence": {
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    "runtime_execution": {
+      "passed": true,
+      "detail": "HTTP 200"
+    },
+    "evaluation": {
+      "passed": true,
+      "detail": "HTTP 200"
+    }
+  },
+  "passed": true
+}

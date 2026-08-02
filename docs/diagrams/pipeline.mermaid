@@ -1,0 +1,14 @@
+graph TD
+    A[Incoming Message] --> B[Media Understanding]
+    B --> C[Evidence Extraction]
+    C --> D[Context Resolver]
+    D --> E[Context Mount Engine]
+    E --> F[Ghost Runtime Orchestrator]
+    F --> G[Safety Engine]
+    F --> H[Personalization Engine]
+    F --> I[Policy Engine]
+    G --> J[Decision Compiler]
+    H --> J
+    I --> J
+    J --> K[Decision DNA]
+    J --> L[Execution Bundle]

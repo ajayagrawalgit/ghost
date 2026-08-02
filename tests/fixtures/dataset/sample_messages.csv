@@ -1,0 +1,9 @@
+message_id,action,message_type,reason,confidence,evidence_message_ids
+M001,notify,payment,personal payment ask from a trusted contact with same-day deadline,0.90,H001
+M002,mute,forward,forwarded meme in muted work group without user mention,0.80,H002
+M003,notify,urgent,direct @mention of user in muted group with same-day deadline,0.92,H001
+M004,digest,promotion,promotion from opted-in business the user engages with,0.75,H003
+M005,mute,scam,unverified new business asking for OTP + risky link + prior reports,0.95,H004
+M006,digest,greeting,routine greeting the user usually dismisses,0.70,H007
+M007,notify,business_update,order status from a business the user has an active relationship with,0.85,H005
+M008,notify,event,society event announcement with a deadline worth notifying about,0.82,H006

@@ -1,0 +1,3 @@
+user_id,group_id,role,is_muted,recent_reads,recent_replies,recent_dismissals,recent_mentions,joined_at
+U1,G1,member,true,40,10,50,3,2024-01-16T09:00:00
+U1,G2,member,false,25,1,80,0,2023-04-01T09:00:00

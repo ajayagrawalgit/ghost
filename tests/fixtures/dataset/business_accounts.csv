@@ -1,0 +1,4 @@
+business_id,display_name,brand,verified,domain,category,account_age_days,reports_count
+B1,Zetta Deals,Zetta,true,zetta.com,retail,900,1
+B2,PayTrn Bank Alerts,PayTrn Bank,false,xn--paytrn-bank.co,finance,12,7
+B3,ShopExpress,ShopExpress,true,shopexpress.in,ecommerce,1200,0

@@ -1,0 +1,2 @@
+user_id,quiet_hours_start,quiet_hours_end,dnd_active,timezone,recent_opens,recent_replies,recent_dismissals,recent_reports,recent_mutes,notifications_per_day,preferred_language,persona
+U1,22:00,07:00,false,Asia/Kolkata,120,45,60,2,3,35,en,professional

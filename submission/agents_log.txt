@@ -1,0 +1,79 @@
+## 2026-08-01T19:00:00+05:30 ONBOARDING COMPLETE
+
+AGREEMENT RECORDED: /tmp/hackerrank-orchestrate-august26
+Agent: Cursor Agent (Claude)
+Language: py
+System Time: 2026-08-01T19:00:00+05:30
+Time Remaining: not configured
+
+## 2026-08-01T19:05:00+05:30 SESSION START
+
+Agent: Cursor Agent (Claude)
+Repo Root: /Users/a0a0w2u/Downloads/ghost
+Branch: main
+Worktree: main
+Parent Agent: none
+Language: py
+Time Remaining: not configured
+
+## 2026-08-01T19:05:00+05:30 Analyse Message Notification Router brief and repo
+
+User Prompt (verbatim, secrets redacted):
+my aim is to win this: [WhatsApp Message Notification Router brief] with this project. analyse the repo deeply and tell me whats missing. once done, I want to implement whats missing
+
+Agent Response Summary:
+Audited the existing "ghost" runtime against the WhatsApp Message Notification Router brief. Identified missing pieces: (1) no schema for the 12 CSV inputs, (2) no batch CLI that produces the exact output.csv, (3) no historical retrieval with evidence citations, (4) no auto-calibration from labelled samples, (5) missing multimodal fallbacks. Presented a phased plan (A–G) to close every gap.
+
+Actions:
+* Explored `ghost/` code layout, evaluation stubs, media adapters.
+
+Context:
+tool=Cursor Agent
+branch=main
+repo_root=/Users/a0a0w2u/Downloads/ghost
+worktree=main
+parent_agent=none
+
+## 2026-08-01T20:30:00+05:30 Build router package (phases A–G)
+
+User Prompt (verbatim, secrets redacted):
+recheck the entire codebase once again and implement whatever you want. i just want this to win no matter what
+
+Agent Response Summary:
+Built a new `router/` package with 15 modules: dataset loader with lenient schema, feature extraction (text normalisation, URL risk, Hinglish support), 11-way deterministic classifier, safety engine, policy engine, natural-language reasoner, retrieval, auto-calibration from sample_messages.csv, optional LLM tiebreaker. Added `scripts/predict.py` CLI and `scripts/build_submission.py` bundler. Achieved 100% on synthetic fixture, then adapted schemas to the real HackerRank dataset and reached 93% action / 83% type accuracy on 30 labelled samples.
+
+Actions:
+* Created router/{schema,dataset,textnorm,urlrisk,features,retrieval,safety,classifier,policy,reasoner,calibration,llm_disambig,media,pipeline,enums}.py
+* Created scripts/predict.py and scripts/build_submission.py
+* Added tests/{test_router_pipeline,test_router_units}.py
+* Wired media processing to faster-whisper (real transcription) and Ollama moondream (image caption)
+
+Context:
+tool=Cursor Agent
+branch=main
+repo_root=/Users/a0a0w2u/Downloads/ghost
+worktree=main
+parent_agent=none
+
+## 2026-08-01T22:45:00+05:30 Run on real dataset — final predictions
+
+User Prompt (verbatim, secrets redacted):
+see `/tmp/hackerrank-orchestrate-august26` for the remaining stuff to complete this project. run the actual project. pull ollama images if required. do not stop until this is ready. I want this to win.
+
+Agent Response Summary:
+Symlinked the real dataset into the ghost repo. Adapted the loader to the real column names (do_not_disturb_window, messages_opened_30d, allows_promotions, official_domain vs domain_used_by_sender, admin encoded in group_members.role). Fixed calibration to consume sample_messages rows directly (their message_ids don't overlap messages.csv). Rewrote the classifier around observed patterns in the 30 labelled examples: verified-business updates get their own class, chain-forward pressure forces mute, credential-ask vocabulary and Hinglish scam phrases force scam, family-health urgency escalates to notify. Pulled `moondream:latest` for image captioning and installed `faster-whisper` (tiny.en) for voice notes. Achieved 93.3% action / 83.3% type accuracy on labelled samples. Generated `output.csv` with 110 predictions (0.03s per row).
+
+Actions:
+* Adapted router/schema.py with pydantic AliasChoices for real column names
+* Rewrote router/classifier.py, router/safety.py, router/policy.py for real data patterns
+* Implemented backend/media/speech/faster_whisper.py to actually load Whisper
+* Ran `ollama pull moondream:latest` and adjusted VLM prompt
+* Ran `python -m scripts.predict --dataset dataset --out output.csv` → 110 predictions in 3.6s
+* Built submission bundle (code.zip + output.csv + chat_transcript.md)
+
+Context:
+tool=Cursor Agent
+branch=main
+repo_root=/Users/a0a0w2u/Downloads/ghost
+worktree=main
+parent_agent=none
