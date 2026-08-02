@@ -380,11 +380,26 @@ ghost/
 
 ## License
 
-[Add your license information here]
+This project is licensed under the GNU General Public License v3.0 - see the [LICENSE](LICENSE) file for details.
 
 ## Contributing
 
-[Add contribution guidelines here]
+We welcome contributions to Ghost! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines on:
+
+- Development setup and environment configuration
+- Code style and quality standards
+- Testing procedures
+- Documentation requirements
+- Pull request process
+- Community guidelines
+
+For direct support or questions about contributing, contact: ajayagrawalofficial@gmail.com
+
+## Code of Conduct
+
+This project adheres to a Code of Conduct that all contributors must follow. Please see [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) for details.
+
+By participating in this project, you agree to abide by its terms.
 
 ---
 
